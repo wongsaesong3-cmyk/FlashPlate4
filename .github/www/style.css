@@ -1,0 +1,14 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f7f7f8; color: #1f2937; }
+.topbar { background: #ea580c; color: #fff; padding: 16px; }
+.topbar h1 { margin: 0; font-size: 22px; }
+.topbar p { margin: 4px 0 0; opacity: 0.9; font-size: 14px; }
+.tabs { display: flex; gap: 8px; padding: 12px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+.tabs button { flex: 1; padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; }
+.tabs button.active { background: #ea580c; color: #fff; border-color: #ea580c; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; padding-bottom: 220px; }
+.card { background: #fff; border-radius: 12px; padding: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.08); display: flex; flex-direction: column; justify-content: space-between; }
+.price { color: #ea580c; font-weight: 700; margin: 8px 0; }
+.card button { background: #111827; color: #fff; border: 0; padding: 8px; border-radius: 8px; }
+.cart { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 2px solid #ea580c; padding: 12px; max-height: 45vh; overflow: auto; }
+.cart ul { list-style: none; padding: 0; margin: 6px 0; }
+.checkout { width: 100%; background: #16a34a; color: #fff; border: 0; padding: 12px; border-radius: 10px; font-size: 16px; }
